@@ -2,17 +2,14 @@
 
 Me chamo Rhuan Santos Sousa, tenho 21 anos e sou de Brasilia. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Universidade Católica de Brasília, com foco em **desenvolvimento full-stack**.
 
-Gosto da parte do software que ninguém vê: a lógica, os dados e a estrutura que fazem uma ideia funcionar de verdade. Quase tudo o que está aqui começou como algo que eu queria entender construindo.
-
 <br>
 
 ### Ferramentas
 
 <table>
-  <tr><td><b>Linguagens</b></td><td>Java &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; SQL</td></tr>
-  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Node.js &nbsp;/&nbsp; APIs REST</td></tr>
-  <tr><td><b>Front-end</b></td><td>HTML5 &nbsp;/&nbsp; CSS3 &nbsp;/&nbsp; React.js</td></tr>
-  <tr><td><b>Banco de dados</b></td><td>PostgreSQL &nbsp;/&nbsp; MySQL</td></tr>
+  <tr><td><b>Back-end</b></td><td>Java &nbsp;/&nbsp; Spring Boot &nbsp;/&nbsp; Node.js &nbsp;/&nbsp; APIs REST</td></tr>
+  <tr><td><b>Front-end</b></td><td>HTML5 &nbsp;/&nbsp; CSS3 &nbsp;/&nbsp; Bootstrap &nbsp;/&nbsp; React.js</td></tr>
+  <tr><td><b>Banco de dados</b></td><td>PostgreSQL &nbsp;/&nbsp; MySQL &nbsp;/&nbsp; MongoDB</td></tr>
   <tr><td><b>Testes</b></td><td>JUnit</td></tr>
   <tr><td><b>Cloud</b></td><td>AWS</td></tr>
   <tr><td><b>Controle de versão</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
