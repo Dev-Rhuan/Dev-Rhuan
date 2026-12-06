@@ -1,4 +1,4 @@
-<p align="right"><sub><a href="">Português</a> &nbsp;·&nbsp; <b>English</b></sub></p>
+<p align="right"><sub><a href="https://github.com/Dev-Rhuan/Dev-Rhuan/blob/main/README.en-US.md">English</a> &nbsp;·&nbsp; <b>Português</b></sub></p>
 
 Me chamo Rhuan Santos Sousa, tenho 21 anos e sou de Brasilia. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Universidade Católica de Brasília, com foco em **desenvolvimento full-stack**.
 
